@@ -1,25 +1,32 @@
-# IT support technician and homelabber
+# Keithan
 
-I support users and computers at work, and run a homelab to keep building my skills in networking, servers and self-hosting.
+**IT support technician building networking and server skills in a homelab**
 
-[cloudscapelab.com](https://cloudscapelab.com) | [keithan@cloudscapelab.com](mailto:keithan@cloudscapelab.com)
+[![Website](https://img.shields.io/badge/cloudscapelab.com-1D4ED8?style=for-the-badge)](https://cloudscapelab.com)
+[![Email](https://img.shields.io/badge/Email_me-475569?style=for-the-badge)](mailto:keithan@cloudscapelab.com)
 
-## At work
+I support users and computers at work. At home I build and run the servers and network behind my own services, and document what broke and how I fixed it.
 
-- **Active Directory:** password resets, account unlocks, group management, and joining PCs to the domain
-- **ServiceNow:** ticketing
-- **Remote support:** BeyondTrust Remote Support (formerly Bomgar)
-- **PC refreshes:** backing up and restoring user data over the local network
-- **Imaging:** setting up computers over the network
+## Featured work
 
-## At home
+| Project | What I did |
+|---|---|
+| [Cabling and MoCA diagnostics](https://github.com/KeithanOwens/Homelab/blob/main/network-cabling-and-diagnostics/README.md) | Fixed dead Ethernet jacks, then raised speeds from about 50 to 1000 Mbps |
+| [Remote access and HTTPS](https://github.com/KeithanOwens/Homelab/blob/main/secure-remote-access/README.md) | Tailscale and a wildcard certificate, with no inbound ports |
+| [Backup and recovery](https://github.com/KeithanOwens/Homelab/blob/main/backup-and-recovery/README.md) | Nightly Proxmox backups, a second copy and a tested restore |
+| [Monitoring and alerting](https://github.com/KeithanOwens/Homelab/blob/main/monitoring-and-alerting/README.md) | Prometheus, Grafana and Loki, with alerts to Discord |
 
-My [homelab](https://github.com/KeithanOwens/Homelab) runs on two Proxmox hosts:
+## Skills
 
-- **Networking:** fixed dead Ethernet jacks and slow MoCA speeds, and set up secure remote access with Tailscale
-- **Services:** DNS filtering, a password manager and an HTTPS reverse proxy
-- **Operations:** nightly backups with a tested restore, plus monitoring with Discord alerts
+| Area | Tools and tasks |
+|---|---|
+| **Support** | ServiceNow, BeyondTrust Remote Support, PC refreshes, data backup and restore, network imaging |
+| **Identity** | Active Directory: password resets, unlocks, groups, domain joins |
+| **Networking** | Cabling, MoCA, DNS filtering, Tailscale, HTTPS reverse proxy |
+| **Systems** | Proxmox VE, Linux containers and VMs, Docker, ZFS |
 
 ## Next
 
-Planning an OPNsense router with VLANs.
+- Set up access points with Omada
+- Move routing to OPNsense with VLANs
+- Add an off-machine backup
