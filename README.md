@@ -15,6 +15,7 @@ I support users and computers at work. At home I build and run the servers and n
 | [Remote access and HTTPS](https://github.com/KeithanOwens/Homelab/blob/main/secure-remote-access/README.md) | Tailscale and a wildcard certificate, with no inbound ports |
 | [Backup and recovery](https://github.com/KeithanOwens/Homelab/blob/main/backup-and-recovery/README.md) | Nightly Proxmox backups, a second copy and a tested restore |
 | [Monitoring and alerting](https://github.com/KeithanOwens/Homelab/blob/main/monitoring-and-alerting/README.md) | Prometheus, Grafana and Loki, with alerts to Discord |
+| [Patch management](https://github.com/KeithanOwens/Homelab/blob/main/patch-management/README.md) | Ansible checks and patches 11 machines, and reports to Discord |
 
 ## Skills
 
@@ -23,7 +24,7 @@ I support users and computers at work. At home I build and run the servers and n
 | **Support** | ServiceNow, BeyondTrust Remote Support, PC refreshes, data backup and restore, network imaging |
 | **Identity** | Active Directory: password resets, unlocks, groups, domain joins |
 | **Networking** | Cabling, MoCA, DNS filtering, Tailscale, HTTPS reverse proxy |
-| **Systems** | Proxmox VE, Linux containers and VMs, Docker, ZFS |
+| **Systems** | Proxmox VE, Linux containers and VMs, Docker, ZFS, Ansible |
 
 ## Next
 
